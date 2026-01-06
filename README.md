@@ -1,2 +1,3 @@
-# kerberules
-Because no one would want to find Cerberus
+# ![Kerberules](./logo.svg)
+
+Because ain't nobody wanna fight Cerberus
